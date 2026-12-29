@@ -47,7 +47,7 @@ Choose Try a sample invoice and select a field to highlight its source. Upload a
 
 ## Validation and scope
 
-Local pytest run — 6 passed, 1 warning in 6.94s. Edge was used to exercise the local interface. Hosted checks run separately. Small template-based regression suite, with 16 examples used for development. It cannot measure real-world accuracy. English, one page, simple item names and decimal USD layouts only. Confidence is the minimum OCR token score on a line, not a calibrated probability. History is unencrypted and local. Avoid private files and network exposure.
+Local pytest run — 6 passed with warnings treated as errors. Edge was used to exercise the local interface. Hosted checks run separately. Small template-based regression suite, with 16 examples used for development. It cannot measure real-world accuracy. English, one page, simple item names and decimal USD layouts only. Confidence is the minimum OCR token score on a line, not a calibrated probability. History is unencrypted and local. Avoid private files and network exposure.
 
 **Next experiment** — Collect licensed unseen layouts and evaluate cell precision, recall and field confidence calibration separately.
 
