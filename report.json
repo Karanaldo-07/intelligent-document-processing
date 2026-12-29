@@ -1,0 +1,223 @@
+{
+  "additional_correct": 82,
+  "cases": [
+    {
+      "id": 0,
+      "variant": "PDF",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 1,
+      "variant": "PNG",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 2,
+      "variant": "Rotated",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 3,
+      "variant": "Noisy",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "variant": "PDF",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "variant": "PNG",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 6,
+      "variant": "Rotated",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "variant": "Noisy",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "variant": "PDF",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 9,
+      "variant": "PNG",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 10,
+      "variant": "Rotated",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 11,
+      "variant": "Noisy",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 12,
+      "variant": "PDF",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 13,
+      "variant": "PNG",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 14,
+      "variant": "Rotated",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 15,
+      "variant": "Noisy",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 16,
+      "variant": "PNG",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 17,
+      "variant": "Rotated",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 18,
+      "variant": "Noisy",
+      "errors": [
+        "total"
+      ],
+      "items": 2,
+      "warnings": [
+        "Missing total"
+      ]
+    },
+    {
+      "id": 19,
+      "variant": "PDF",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 20,
+      "variant": "PNG",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 21,
+      "variant": "Rotated",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 22,
+      "variant": "Noisy",
+      "errors": [
+        "total"
+      ],
+      "items": 1,
+      "warnings": [
+        "Subtotal plus tax differs from total",
+        "Item sum differs from subtotal",
+        "Check unit arithmetic"
+      ]
+    },
+    {
+      "id": 23,
+      "variant": "PDF",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 24,
+      "variant": "PNG",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 25,
+      "variant": "Rotated",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    },
+    {
+      "id": 26,
+      "variant": "Noisy",
+      "errors": [],
+      "items": 3,
+      "warnings": [
+        "Check unit arithmetic"
+      ]
+    },
+    {
+      "id": 27,
+      "variant": "PDF",
+      "errors": [],
+      "items": 3,
+      "warnings": []
+    }
+  ],
+  "correct": {
+    "kind": 28,
+    "number": 28,
+    "date": 28,
+    "vendor": 28,
+    "subtotal": 28,
+    "tax": 28,
+    "total": 26
+  },
+  "accuracy": 0.9897959183673469
+}

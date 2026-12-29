@@ -1,0 +1,14 @@
+fastapi==0.169.1
+httpx==0.29.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+plotly==7.3.0
+pydantic==2.14.4
+pypdfium2==5.16.1
+pytesseract==0.3.13
+pytest==9.2.0
+python-multipart==0.0.37
+reportlab==5.2.0
+requests==2.34.2
+uvicorn==0.58.0
