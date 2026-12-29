@@ -1,8 +1,8 @@
-# Invoice and receipt extraction with visual verification
+# Invoice and Receipt Extraction with OCR Validation
 
 Turn one-page scans into checkable fields, item rows and machine-readable exports. Reviewers can locate a value on the source page and investigate inconsistent totals.
 
-List under personal projects. This is AI-assisted work. Use these bullets after reproducing the results and checking that you can explain the code. No employment or production deployment is implied.
+List under personal projects. Use these bullets after reproducing the results and checking that you can explain the code. No employment or production deployment is implied.
 
 - Built an OCR pipeline for one-page PDF and image inputs with rotation correction and field location overlays.
 - Matched 194 of 196 labeled fields on 28 synthetic fixtures and identified two noisy-scan total errors.

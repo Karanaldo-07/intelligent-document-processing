@@ -1,4 +1,4 @@
-# Invoice and receipt extraction with visual verification
+# Invoice and Receipt Extraction with OCR Validation
 
 Turn one-page scans into checkable fields, item rows and machine-readable exports. Reviewers can locate a value on the source page and investigate inconsistent totals.
 
@@ -60,4 +60,6 @@ Local pytest run — 6 passed, 1 warning in 6.94s. Edge was used to exercise the
 
 [Learning path](LEARNING_GUIDE.md) · [Interview practice](INTERVIEW_GUIDE.md) · [Résumé notes](RESUME_GUIDE.md)
 
-[Karan Sampat Bise](https://github.com/Karanaldo-07) · AI-assisted portfolio project · [MIT code license](LICENSE)
+[Karan Sampat Bise](https://github.com/Karanaldo-07) · [MIT code license](LICENSE)
+
+**Artificial Intelligence Project** · Personal portfolio work. AI tools supported development and documentation.

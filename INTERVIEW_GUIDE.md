@@ -1,4 +1,4 @@
-# Invoice and receipt extraction with visual verification · interview practice
+# Interview guide · Invoice and Receipt Extraction with OCR Validation
 
 ## 30 seconds
 

@@ -1,4 +1,4 @@
-# Learn Invoice and receipt extraction with visual verification
+# Learning guide · Invoice and Receipt Extraction with OCR Validation
 
 Start with Python functions, DataFrame indexing, HTTP and basic probability. Review ReportLab, pypdfium2, rule-based entity recognition, OCR validation. Keep a copy of the baseline report before experimenting.
 
